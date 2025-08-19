@@ -1,0 +1,6 @@
+/* In css/main.css */
+.wrap-modal1.show-modal1 {
+    visibility: visible;
+    opacity: 1;
+    z-index: 9999;
+}
